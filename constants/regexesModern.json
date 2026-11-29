@@ -1,5 +1,5 @@
 {
-  "sourceLabel": "a608a07",
+  "sourceLabel": "0480a58",
   "regexes": {
     "abiphone.snake.name": "Snake|Eat 8 apples to win!",
     "achievements.bestiary": "Bestiary Milestone (?\u003cmilestone\u003e.*)",
@@ -626,6 +626,8 @@
     "event.lobby.waypoint.presents.foundall": "§aCongratulations! You found all the presents in every lobby!",
     "event.lobby.waypoint.presents.foundalready": "§cYou have already found this present!",
     "event.spooky.chat.chest": "§[6c]§l(?\u003ctype\u003eSPOOKY|PARTY)! §r§7A §r§(?\u003ccolor\u003e[6c])(?\u003cchest\u003eTrick or Treat Chest|Party Chest) §r§7has appeared!",
+    "event.stonksauction.bid.increased": "Successfully increased your Stonk bid by (?\u003camount\u003e[\\d,]+) Coins!",
+    "event.stonksauction.bid.placed": "Successfully placed your Stonk bid of (?\u003camount\u003e[\\d,]+) Coins!",
     "event.timing.season.locked": "^(?\u003cname\u003e.+) is only available during the season of (?\u003cseason\u003e.+)!$",
     "event.winter.drank.jyrre": "§7You consumed a §r§6Refined Bottle of Jyrre §r§7and gained §r§b\\+300 Intelligence §r§7for §r§a60m§r§7!",
     "event.winter.giftapi.giftname": "(?:WHITE|RED|GREEN)_GIFT$",
