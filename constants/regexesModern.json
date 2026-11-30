@@ -1,5 +1,5 @@
 {
-  "sourceLabel": "d41a174",
+  "sourceLabel": "82df687",
   "regexes": {
     "abiphone.snake.name": "Snake|Eat 8 apples to win!",
     "achievements.bestiary": "Bestiary Milestone (?\u003cmilestone\u003e.*)",
@@ -411,6 +411,7 @@
     "data.party.others.transfer.voluntary": "The party was transferred to (?\u003cnewowner\u003e.*) by (?\u003cname\u003e.*)",
     "data.party.you.joined": "§eYou have joined (?\u003cname\u003e.*)\u0027s? §eparty!",
     "data.party.you.kicked": "§eYou have been kicked from the party by .* §e",
+    "data.purse.auctionhouse.saleclaim": "^You collected (?\u003ccoins\u003e[\\d,]+) coins from selling .+ in an auction!$",
     "data.purse.coins": "(?:§.)*(?:Piggy|Purse): §6(?\u003ccoins\u003e[\\d,.]+)(?: ?(?:§.)*\\([+-](?\u003cearned\u003e[\\d,.]+)\\)?|.*)?$",
     "data.purse.piggy": "(?:§.)*Piggy: (?\u003ccoins\u003e.*)",
     "data.quiver.chat.addedtoquiver": "(?:§.)*You\u0027ve added (?:§.)*(?\u003ctype\u003e.*) x(?\u003camount\u003e.*) (?:§.)*to your quiver!",
