@@ -3,438 +3,452 @@
     "lobby": [
       {
         "name": "Present 1",
-        "position": "-39:92:-26"
+        "position": "-41:92:-2"
       },
       {
         "name": "Present 2",
-        "position": "15:64:182"
+        "position": "-63:93:15"
       },
       {
         "name": "Present 3",
-        "position": "-6:65:124"
+        "position": "-68:120:3"
       },
       {
         "name": "Present 4",
-        "position": "25:66:96"
+        "position": "-78:109:32"
       },
       {
         "name": "Present 5",
-        "position": "64:58:106"
+        "position": "-17:69:-11"
       },
       {
         "name": "Present 6",
-        "position": "70:67:151"
+        "position": "-35:89:57"
       },
       {
         "name": "Present 7",
-        "position": "103:68:140"
+        "position": "-5:64:33"
       },
       {
         "name": "Present 8",
-        "position": "-60:85:-40"
+        "position": "-85:126:48"
       },
       {
         "name": "Present 9",
-        "position": "-19:87:-79"
+        "position": "-49:79:-66"
       },
       {
         "name": "Present 10",
-        "position": "-53:83:-87"
+        "position": "-15:85:-78"
       },
       {
         "name": "Present 11",
-        "position": "-108:64:-71"
+        "position": "19:58:-45"
       },
       {
         "name": "Present 12",
-        "position": "-51:94:-2"
+        "position": "15:31:5"
       },
       {
         "name": "Present 13",
-        "position": "-160:57:-102"
+        "position": "30:63:48"
       },
       {
         "name": "Present 14",
-        "position": "-223:51:-1"
+        "position": "32:37:50"
       },
       {
         "name": "Present 15",
-        "position": "-178:63:39"
+        "position": "-160:62:49"
       },
       {
         "name": "Present 16",
-        "position": "35:64:20"
+        "position": "-99:62:110"
       },
       {
         "name": "Present 17",
-        "position": "81:75:7"
+        "position": "16:84:107"
       },
       {
         "name": "Present 18",
-        "position": "153:64:-41"
+        "position": "10:64:128"
       },
       {
         "name": "Present 19",
-        "position": "105:87:-49"
+        "position": "50:58:100"
       },
       {
         "name": "Present 20",
-        "position": "143:80:-103"
+        "position": "95:63:-3"
       },
       {
         "name": "Present 21",
-        "position": "133:68:-136"
+        "position": "100:90:49"
       },
       {
         "name": "Present 22",
-        "position": "115:58:-175"
+        "position": "-35:60:156"
       },
       {
         "name": "Present 23",
-        "position": "-2:60:174"
+        "position": "-133:71:-139"
       },
       {
         "name": "Present 24",
-        "position": "12:51:-238"
+        "position": "92:62:-69"
       },
       {
         "name": "Present 25",
-        "position": "59:105:-137"
+        "position": "119:75:22"
       },
       {
         "name": "Present 26",
-        "position": "57:62:-80"
+        "position": "51:93:-144"
       },
       {
         "name": "Present 27",
-        "position": "-75:128:58"
+        "position": "-100:58:172"
       },
       {
         "name": "Present 28",
-        "position": "-68:120:-3"
+        "position": "70:67:140"
       },
       {
         "name": "Present 29",
-        "position": "-146:106:22"
+        "position": "-124:64:173"
       },
       {
         "name": "Present 30",
-        "position": "-135:69:-13"
+        "position": "-43:57:191"
       },
       {
         "name": "Present 31",
-        "position": "11:32:0"
+        "position": "140:53:-13"
       },
       {
         "name": "Present 32",
-        "position": "-22:62:-125"
+        "position": "132:71:-82"
       },
       {
         "name": "Present 33",
-        "position": "-90:59:-171"
+        "position": "-190:51:-152"
       },
       {
         "name": "Present 34",
-        "position": "0:55:252"
+        "position": "-72:58:206"
       },
       {
         "name": "Present 35",
-        "position": "-131:71:-128"
+        "position": "75:62:-165"
       },
       {
         "name": "Present 36",
-        "position": "-98:110:46"
+        "position": "-149:56:184"
       },
       {
         "name": "Present 37",
-        "position": "-53:92:22"
+        "position": "160:68:-20"
       },
       {
         "name": "Present 38",
-        "position": "-50:85:32"
+        "position": "-67:51:-237"
       },
       {
         "name": "Present 39",
-        "position": "-131:55:176"
+        "position": "183:64:-68"
       },
       {
         "name": "Present 40",
-        "position": "-77:60:169"
+        "position": "199:60:12"
       }
     ],
     "tntlobby": [
       {
         "name": "Present 1",
-        "position": "6:71:-2"
+        "position": "2:71:5"
       },
       {
         "name": "Present 2",
-        "position": "7:72:49"
+        "position": "40:74:31"
       },
       {
         "name": "Present 3",
-        "position": "22:72:-34"
+        "position": "40:72:-32"
       }
     ],
     "blitzlobby": [
       {
         "name": "Present 1",
-        "position": "18:51:8"
+        "position": "6:52:-6"
       },
       {
         "name": "Present 2",
-        "position": "54:52:16"
+        "position": "10:66:39"
       },
       {
         "name": "Present 3",
-        "position": "58:54:-45"
+        "position": "39:93:-69"
       }
     ],
     "megawallslobby": [
       {
         "name": "Present 1",
-        "position": "37:53:0"
+        "position": "5:51:-3"
       },
       {
         "name": "Present 2",
-        "position": "5:66:38"
+        "position": "37:52:-21"
       },
       {
         "name": "Present 3",
-        "position": "1:56:-35"
+        "position": "-43:70:3"
       }
     ],
     "arcadelobby": [
       {
         "name": "Present 1",
-        "position": "-1:63:9"
+        "position": "3:63:-9"
       },
       {
         "name": "Present 2",
-        "position": "99:84:-1"
+        "position": "83:88:-17"
       },
       {
         "name": "Present 3",
-        "position": "-56:63:27"
+        "position": "51:56:71"
       }
     ],
     "mcgolobby": [
       {
         "name": "Present 1",
-        "position": "28:52:7"
+        "position": "5:54:-4"
       },
       {
         "name": "Present 2",
-        "position": "61:55:41"
+        "position": "-1:52:10"
       },
       {
         "name": "Present 3",
-        "position": "-26:53:32"
+        "position": "-6:52:-35"
       }
     ],
     "uhclobby": [
       {
         "name": "Present 1",
-        "position": "-7:28:-20"
+        "position": "7:28:5"
       },
       {
         "name": "Present 2",
-        "position": "28:29:-22"
+        "position": "29:29:42"
       },
       {
         "name": "Present 3",
-        "position": "-53:29:36"
+        "position": "67:28:-33"
       }
     ],
     "bglobby": [
       {
         "name": "Present 1",
-        "position": "-2560:48:744"
+        "position": "-2527:56:713"
       },
       {
         "name": "Present 2",
-        "position": "-2601:43:852"
+        "position": "-2556:51:739"
       },
       {
         "name": "Present 3",
-        "position": "-2522:54:779"
+        "position": "-2586:51:768"
       }
     ],
     "smashlobby": [
       {
         "name": "Present 1",
-        "position": "811:36:62"
+        "position": "677:67:161"
       },
       {
         "name": "Present 2",
-        "position": "821:36:29"
+        "position": "832:36:66"
       },
       {
         "name": "Present 3",
-        "position": "779:35:127"
+        "position": "860:35:42"
       }
     ],
     "housinglobby": [
       {
         "name": "Present 1",
-        "position": "-3:68:9"
+        "position": "-29:65:23"
       },
       {
         "name": "Present 2",
-        "position": "14:65:77"
+        "position": "-32:67:-34"
       },
       {
         "name": "Present 3",
-        "position": "126:72:17"
+        "position": "63:72:40"
       }
     ],
     "swlobby": [
       {
         "name": "Present 1",
-        "position": "37:65:-1"
+        "position": "2:63:-12"
       },
       {
         "name": "Present 2",
-        "position": "50:63:-24"
+        "position": "32:63:0"
       },
       {
         "name": "Present 3",
-        "position": "-4:63:36"
+        "position": "23:65:-48"
       },
       {
         "name": "Present 4",
-        "position": "42:65:31"
+        "position": "55:66:0"
       },
       {
         "name": "Present 5",
-        "position": "-26:63:-24"
+        "position": "44:44:38"
       }
     ],
     "legacylobby": [
       {
         "name": "Present 1",
-        "position": "-6:82:-21"
+        "position": "14:83:-32"
       },
       {
         "name": "Present 2",
-        "position": "-55:85:-60"
+        "position": "38:87:19"
       },
       {
         "name": "Present 3",
-        "position": "-43:77:-182"
+        "position": "-70:70:-18"
       }
     ],
     "prototypelobby": [
       {
         "name": "Present 1",
-        "position": "-6:73:-20"
+        "position": "-12:74:2"
       },
       {
         "name": "Present 2",
-        "position": "-17:84:-51"
+        "position": "-40:83:-29"
       },
       {
         "name": "Present 3",
-        "position": "-41:70:4"
+        "position": "1:76:-60"
       }
     ],
     "bedwarslobby": [
       {
         "name": "Present 1",
-        "position": "5:67:4"
+        "position": "-26:67:-7"
       },
       {
         "name": "Present 2",
-        "position": "-25:67:7"
+        "position": "27:70:-15"
       },
       {
         "name": "Present 3",
-        "position": "-58:70:-11"
+        "position": "-31:88:-52"
       },
       {
         "name": "Present 4",
-        "position": "-55:95:-108"
+        "position": "78:72:-42"
       },
       {
         "name": "Present 5",
-        "position": "-8:82:93"
+        "position": "88:112:121"
       }
     ],
     "mmlobby": [
       {
         "name": "Present 1",
-        "position": "30:68:0"
+        "position": "-1:69:-6"
       },
       {
         "name": "Present 2",
-        "position": "-55:71:1"
+        "position": "57:71:5"
       },
       {
         "name": "Present 3",
-        "position": "146:107:-43"
+        "position": "-2:77:71"
       }
     ],
     "bblobby": [
       {
         "name": "Present 1",
-        "position": "8:67:6"
+        "position": "8:67:-6"
       },
       {
         "name": "Present 2",
-        "position": "-21:69:0"
+        "position": "55:69:28"
       },
       {
         "name": "Present 3",
-        "position": "113:70:0"
+        "position": "121:99:-11"
       }
     ],
     "duelslobby": [
       {
         "name": "Present 1",
-        "position": "0:69:-5"
+        "position": "-7:69:34"
       },
       {
         "name": "Present 2",
-        "position": "-6:70:-18"
+        "position": "-42:72:-39"
       },
       {
         "name": "Present 3",
-        "position": "-43:133:12"
+        "position": "69:69:-30"
       }
     ],
     "woollobby": [
       {
         "name": "Present 1",
-        "position": "-24:75:-8"
+        "position": "-41:79:-7"
       },
       {
         "name": "Present 2",
-        "position": "-64:107:0"
+        "position": "-14:75:51"
       },
       {
         "name": "Present 3",
-        "position": "34:76:22"
+        "position": "125:86:0"
       }
     ]
   },
   "presents_entrances": {
     "lobby": [
       {
-        "name": "Present 18 Entrance",
-        "position": "152:63:-25"
+        "name": "Present 4 Entrance",
+        "position": "-95:112:21"
+      },
+      {
+        "name": "Present 9 Entrance",
+        "position": "-55:87:-39"
+      },
+      {
+        "name": "Present 12 & 14 Entrance (via well)",
+        "position": "10:65:0"
+      },
+      {
+        "name": "Present 14 Entrance",
+        "position": "54:24:59"
+      },
+      {
+        "name": "Present 20 Entrance",
+        "position": "103:75:10"
+      },
+      {
+        "name": "Present 31 Entrance L Down",
+        "position": "181:68:-34"
       }
     ],
-	"bglobby": [
-      {
-        "name": "Present 2 Entrance",
-        "position": "-2576:47:758"
-      }
-	],
-	"prototypelobby": [
+    "bglobby": [
       {
         "name": "Present 3 Entrance",
-        "position": "-52:75:2"
+        "position": "-2571:51:770"
       }
-	]
+    ]
   }
 }
