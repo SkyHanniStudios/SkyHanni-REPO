@@ -40,7 +40,7 @@
     "garden",
     "glacite",
     "glowing",
-    "gold",
+    "golemforge",
     "gt",
     "hollows",
     "home",
@@ -379,13 +379,13 @@
       ]
     },
     "GOLD": {
-      "display_name": "Gold Mine",
+      "display_name": "Golemforge",
       "island": "GOLD_MINES",
       "x": -3.5,
       "y": 74,
       "z": -277.5,
       "commands": [
-        "gold"
+        "golemforge"
       ]
     },
     "JUNGLE": {

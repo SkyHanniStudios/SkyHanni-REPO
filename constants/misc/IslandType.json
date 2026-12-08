@@ -110,7 +110,7 @@
       }
     },
     "GOLD_MINES": {
-      "name": "Gold Mine",
+      "name": "Golemforge",
       "api_name": "mining_1",
       "bounds": {
         "max_x": 47, 
