@@ -708,11 +708,11 @@
       "position": "80:72:-90",
       "skinOrType": "EntityWitch"
     },
-    "Andrew": {
+    "Blacksmith Andrew": {
       "rarity": "uncommon",
       "need_items": [],
-      "mode": "hub",
-      "position": "38:68:-47",
+      "mode": "mining_2",
+      "position": "15:43:-433",
       "skinOrType": "EntityVillager"
     },
     "Anita": {
@@ -799,11 +799,11 @@
       "position": "191:216:154",
       "skinOrType": "EntityVillager"
     },
-    "Duke": {
+    "Old Man Duke": {
       "rarity": "uncommon",
       "need_items": [],
-      "mode": "hub",
-      "position": "-12:70:-96",
+      "mode": "mining_2",
+      "position": "-16:40:-425",
       "skinOrType": "EntityVillager"
     },
     "Dusk": {
@@ -889,21 +889,12 @@
       "position": "-32:69:6",
       "skinOrType": "eyJ0aW1lc3RhbXAiOjE1Njk1MTE5NjQ0NzEsInByb2ZpbGVJZCI6ImEyZjgzNDU5NWM4OTRhMjdhZGQzMDQ5NzE2Y2E5MTBjIiwicHJvZmlsZU5hbWUiOiJiUHVuY2giLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg1NjY0NTc0NGJmY2E2YWYwM2MyM2UyOTdlNmVkZTc5YjUyOGQxZDI0ZWM1MGQzYTY0YWJlYzNhMDgzNGI5NDUifX19"
     },
-    "Felix": {
+    "Fisherman Felix": {
       "rarity": "uncommon",
       "need_items": [],
-      "mode": "hub",
-      "position": "-26:68:-104",
+      "mode": "mining_2",
+      "position": "-20:41:-406",
       "skinOrType": "EntityVillager"
-    },
-    "Fisherman Gerald": {
-      "rarity": "uncommon",
-      "need_items": [
-        "Carrot"
-      ],
-      "mode": "hub",
-      "position": "118:71:-32",
-      "skinOrType": "eyJ0aW1lc3RhbXAiOjE1NTk1NzQ0MjU3OTEsInByb2ZpbGVJZCI6ImZkNjBmMzZmNTg2MTRmMTJiM2NkNDdjMmQ4NTUyOTlhIiwicHJvZmlsZU5hbWUiOiJSZWFkIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hNjc1ZjA3MWVmYjBjZjI3YmYxNjA4MWUzZjgyZjliNWY4YWU4OGVjYTllZTk1MjNiNjIxNmU2MTdmNmY0NWM5In19fQ=="
     },
     "Fragilis": {
       "rarity": "rare",
@@ -964,8 +955,8 @@
       "need_items": [
         "Red Mushroom Block"
       ],
-      "mode": "hub",
-      "position": "51:78:20",
+      "mode": "mining_2",
+      "position": "-8:41:-411",
       "skinOrType": "eyJ0aW1lc3RhbXAiOjE1NzUzMDMzNzQ3NjcsInByb2ZpbGVJZCI6IjQxZDNhYmMyZDc0OTQwMGM5MDkwZDU0MzRkMDM4MzFiIiwicHJvZmlsZU5hbWUiOiJNZWdha2xvb24iLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2U5ZTIzYmU3ZjA0NTU2ZmEzMzM1MWE0Yzc3MWEzZjA1ZjRhNmQyN2RlNDEzYTM2ZDAyMzBjNjFmNzE2OTg3OTkifX19"
     },
     "Gwendolyn": {
@@ -1004,11 +995,11 @@
       "position": "-1:75:-307",
       "skinOrType": "eyJ0aW1lc3RhbXAiOjE1NTk1OTU4NzUyNDgsInByb2ZpbGVJZCI6ImEyZjgzNDU5NWM4OTRhMjdhZGQzMDQ5NzE2Y2E5MTBjIiwicHJvZmlsZU5hbWUiOiJiUHVuY2giLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzY2MWUxYTNhOTRiZjIyY2FmMjgyNWIyZjE2NzZjYWQzN2ExNjRlNDc3NGYyNzgzNzZmNzI5M2I0MzE0MzRmMTgifX19"
     },
-    "Jack": {
+    "Farmer Jack": {
       "rarity": "uncommon",
       "need_items": [],
-      "mode": "hub",
-      "position": "-1:70:-55",
+      "mode": "mining_2",
+      "position": "-3:42:-438",
       "skinOrType": "EntityVillager"
     },
     "Jacob": {
@@ -1020,11 +1011,11 @@
       "position": "46:73:-128",
       "skinOrType": "ewogICJ0aW1lc3RhbXAiIDogMTYwNDM3MDQyNDk4NiwKICAicHJvZmlsZUlkIiA6ICI0MWQzYWJjMmQ3NDk0MDBjOTA5MGQ1NDM0ZDAzODMxYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNZWdha2xvb24iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I4YmIxYjQ4ZjRiYWJjNjdjZTM5NTQ3MjA4ZmRiZWQ3MjJjYTU5OGNkZjMwNjgxZTM2N2M2MjQ3Y2FiMTkxOCIKICAgIH0KICB9Cn0="
     },
-    "Jamie": {
+    "Cartographer Jamie": {
       "rarity": "uncommon",
       "need_items": [],
-      "mode": "hub",
-      "position": "-36:68:-39",
+      "mode": "mining_2",
+      "position": "-2:41:-419",
       "skinOrType": "EntityVillager"
     },
     "Jerry": {
@@ -1049,21 +1040,21 @@
       "position": "-11:78:-337",
       "skinOrType": "eyJ0aW1lc3RhbXAiOjE1NjAxOTM2MzQxNTQsInByb2ZpbGVJZCI6ImEyZjgzNDU5NWM4OTRhMjdhZGQzMDQ5NzE2Y2E5MTBjIiwicHJvZmlsZU5hbWUiOiJiUHVuY2giLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Q5M2Q5NjM2YWE5NTU2YWNmNGJlMmNjNThkOTNmZjBiNTMyZTY4MDk4ZjgwYTdkYzE1MWEwZjFkMTZiOGU1ZjgifX19"
     },
-    "Leo": {
+    "Butcher Leo": {
       "rarity": "uncommon",
       "need_items": [],
-      "mode": "hub",
-      "position": "-8:70:-76",
+      "mode": "mining_2",
+      "position": "-45:43:-405",
       "skinOrType": "EntityVillager"
     },
-    "Liam": {
+    "Leatherworker Liam": {
       "rarity": "uncommon",
       "need_items": [],
-      "mode": "hub",
-      "position": "10:70:-42",
+      "mode": "mining_2",
+      "position": "-37:42:-411",
       "skinOrType": "EntityVillager"
     },
-    "Librarian": {
+    "Master Librarian": {
       "rarity": "uncommon",
       "need_items": [
         "Sugar Cane"
@@ -1094,11 +1085,11 @@
       "position": "77:199:-110",
       "skinOrType": "ewogICJ0aW1lc3RhbXAiIDogMTYxNTI0MjQ5OTc0NywKICAicHJvZmlsZUlkIiA6ICI3ZGEyYWIzYTkzY2E0OGVlODMwNDhhZmMzYjgwZTY4ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJHb2xkYXBmZWwiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2RhMzA4Y2FlMTc3MGY2YjcwOWIxZjA4MDA0Y2EyZTljMjBhZjZmZjhlYzUzODFkMTE0YzQ0MDZkZjZiODBiYyIKICAgIH0KICB9Cn0="
     },
-    "Lynn": {
+    "Librarian Lynn": {
       "rarity": "uncommon",
       "need_items": [],
-      "mode": "hub",
-      "position": "-22:68:-125",
+      "mode": "mining_2",
+      "position": "-5:42:-433",
       "skinOrType": "EntityVillager"
     },
     "Madame Eleanor Q. Goldsworth III": {
@@ -1136,6 +1127,15 @@
       "rarity": "uncommon",
       "need_items": [],
       "mode": "crystal_hollows"
+    },
+    "Odger": {
+      "rarity": "rare",
+      "need_items": [
+        "Nether Wart"
+      ],
+      "mode": "crimson_isle",
+      "position": "-373:207:-810",
+      "skinOrType": "ewogICJ0aW1lc3RhbXAiIDogMTY0MzcwODM3MTAxNywKICAicHJvZmlsZUlkIiA6ICI0MjEwNTYxMWQxZjM0NzAyOTQ4NjE3OTYzMDY3NjY2NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJUcmlraXRyYWthdGVsYXp6IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzk3M2VjMmFkMzgxZmM4ODMxYThhNmEyMzhmMzhkODAwNmNhNTFkNTY1NDJkZDk5MTllNDk1NWI5YWM4OWFmNGQiCiAgICB9CiAgfQp9"
     },
     "Old Man Garry": {
       "rarity": "rare",
@@ -1257,11 +1257,11 @@
       "position": "-19:78:-325",
       "skinOrType": "EntityVillager"
     },
-    "Ryu": {
+    "Fletcher Ryu": {
       "rarity": "uncommon",
       "need_items": [],
-      "mode": "hub",
-      "position": "28:70:-116",
+      "mode": "mining_2",
+      "position": "-22:41:-415",
       "skinOrType": "EntityVillager"
     },
     "Sargwyn": {
@@ -1310,11 +1310,11 @@
       "mode": "farming_1",
       "position": "260:182:-565"
     },
-    "Stella": {
+    "Shepherd Stella": {
       "rarity": "uncommon",
       "need_items": [],
-      "mode": "hub",
-      "position": "17:70:-100",
+      "mode": "mining_2",
+      "position": "-45:43:-405",
       "skinOrType": "EntityVillager"
     },
     "Tammy": {
@@ -1358,11 +1358,11 @@
       "position": "119:65:147",
       "skinOrType": "ewogICJ0aW1lc3RhbXAiIDogMTY4MzgyNjIyOTU3MywKICAicHJvZmlsZUlkIiA6ICI0YjBhOTI4NDY2NDY0NmRlYjY5NDJiZTIzZTlhMWQyZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJJc2FhY0FsdCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83M2YwNzI5NDBhOTQyYjk1M2EzZjlkMTM5MWZmMzQyYjdkMTkwNzZmN2ExYTNlOTQ0MDQwZDY0MjBjN2Q0OTgwIgogICAgfQogIH0KfQ=="
     },
-    "Tom": {
+    "Toolsmith Tom": {
       "rarity": "uncommon",
       "need_items": [],
-      "mode": "hub",
-      "position": "28:69:-58",
+      "mode": "mining_2",
+      "position": "5:42:-429",
       "skinOrType": "EntityVillager"
     },
     "Trevor": {
@@ -1372,11 +1372,11 @@
       "position": "281:104:-542",
       "skinOrType": "ewogICJ0aW1lc3RhbXAiIDogMTYxODI2MzEwNDI4NywKICAicHJvZmlsZUlkIiA6ICI3NTE0NDQ4MTkxZTY0NTQ2OGM5NzM5YTZlMzk1N2JlYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJUaGFua3NNb2phbmciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjEwMmY4MjE0ODQ2MWNlZDFmN2I2MmUzMjZlYjJkYjNhOTRhMzNjYmE4MWQ0MjgxNDUyYWY0ZDhhZWNhNDk5MSIKICAgIH0KICB9Cn0="
     },
-    "Vex": {
+    "Cleric Vex": {
       "rarity": "uncommon",
       "need_items": [],
-      "mode": "hub",
-      "position": "-17:70:-82",
+      "mode": "mining_2",
+      "position": "-4:41:-417",
       "skinOrType": "EntityVillager"
     },
     "Vinyl Collector": {
@@ -1511,12 +1511,6 @@
       "mode": "mining_3",
       "position": "-15:136:217",
       "skinOrType": "ewogICJ0aW1lc3RhbXAiIDogMTYwODMxMzM3MzE3MywKICAicHJvZmlsZUlkIiA6ICI0MWQzYWJjMmQ3NDk0MDBjOTA5MGQ1NDM0ZDAzODMxYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNZWdha2xvb24iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjVmMzFjMWMyMTVhNTdlOTM3ZmQ3NWFiMzU3ODJmODVlYzI0MmExYjFmOTUwYTI2YTQyYmI1ZTBhYTVjYmVkYSIKICAgIH0KICB9Cn0="
-    },
-    "Dante Goon": {
-      "rarity": "legendary",
-      "need_items": [
-        "Wild Rose"
-      ]
     },
     "Dulin": {
       "rarity": "legendary",
@@ -1860,14 +1854,6 @@
       "position": "37:74:-39",
       "skinOrType": "eyJ0aW1lc3RhbXAiOjE1NzMwNTQyNjQwODgsInByb2ZpbGVJZCI6IjQxZDNhYmMyZDc0OTQwMGM5MDkwZDU0MzRkMDM4MzFiIiwicHJvZmlsZU5hbWUiOiJNZWdha2xvb24iLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE4Y2EwYzg5YmVmOGM0ZTdlNTIxYjExMzgyMWZmZGYwMGU3YjVlYjU1MmEzNzhmOTAzN2NiZWM2NTVkZDI3YzgiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ==",
       "unknown_rewards": true
-    },
-    "Archeologist": {
-      "rarity": "rare",
-      "need_items": [
-        "Nether Wart"
-      ],
-      "skinOrType": "ewogICJ0aW1lc3RhbXAiIDogMTYxMjgwOTU0ODAzMCwKICAicHJvZmlsZUlkIiA6ICIzOTg5OGFiODFmMjU0NmQxOGIyY2ExMTE1MDRkZGU1MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNeVV1aWRJcyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82ODVlODNhMDk5NTFhMmMyZGI3ODM2MGJjOTU0NmJiMGQ0NTQ5NzViNWU1YTM0NGNhMWRhZmY0MDhhNjdlOWYxIgogICAgfQogIH0KfQ==",
-      "mode": "combat_1"
     },
     "Sam": {
       "rarity": "legendary",
