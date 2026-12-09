@@ -40,6 +40,8 @@
     "garden",
     "glacite",
     "glowing",
+    "gold",
+    "golem",
     "golemforge",
     "gt",
     "hollows",
@@ -385,6 +387,8 @@
       "y": 74,
       "z": -277.5,
       "commands": [
+        "gold",
+        "golem",
         "golemforge"
       ]
     },
