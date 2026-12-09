@@ -1044,7 +1044,7 @@
       "rarity": "uncommon",
       "need_items": [],
       "mode": "mining_2",
-      "position": "-45:43:-405",
+      "position": "-38:43:-406",
       "skinOrType": "EntityVillager"
     },
     "Leatherworker Liam": {
@@ -1134,7 +1134,7 @@
         "Nether Wart"
       ],
       "mode": "crimson_isle",
-      "position": "-373:207:-810",
+      "position": "-374:207:-811",
       "skinOrType": "ewogICJ0aW1lc3RhbXAiIDogMTY0MzcwODM3MTAxNywKICAicHJvZmlsZUlkIiA6ICI0MjEwNTYxMWQxZjM0NzAyOTQ4NjE3OTYzMDY3NjY2NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJUcmlraXRyYWthdGVsYXp6IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzk3M2VjMmFkMzgxZmM4ODMxYThhNmEyMzhmMzhkODAwNmNhNTFkNTY1NDJkZDk5MTllNDk1NWI5YWM4OWFmNGQiCiAgICB9CiAgfQp9"
     },
     "Old Man Garry": {
