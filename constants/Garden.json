@@ -706,14 +706,14 @@
       ],
       "mode": "hub",
       "position": "80:72:-90",
-      "skinOrType": "EntityWitch"
+      "skinOrType": "Witch"
     },
     "Blacksmith Andrew": {
       "rarity": "uncommon",
       "need_items": [],
       "mode": "mining_2",
       "position": "15:43:-433",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Anita": {
       "rarity": "uncommon",
@@ -797,14 +797,14 @@
       "need_items": [],
       "mode": "mines_3",
       "position": "191:216:154",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Old Man Duke": {
       "rarity": "uncommon",
       "need_items": [],
       "mode": "mining_2",
       "position": "-16:40:-425",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Dusk": {
       "rarity": "uncommon",
@@ -878,7 +878,7 @@
       ],
       "mode": "farming_1",
       "position": "144:73:-240",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Fear Mongerer": {
       "rarity": "uncommon",
@@ -894,7 +894,7 @@
       "need_items": [],
       "mode": "mining_2",
       "position": "-20:41:-406",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Fragilis": {
       "rarity": "rare",
@@ -1000,7 +1000,7 @@
       "need_items": [],
       "mode": "mining_2",
       "position": "-3:42:-438",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Jacob": {
       "rarity": "uncommon",
@@ -1016,7 +1016,7 @@
       "need_items": [],
       "mode": "mining_2",
       "position": "-2:41:-419",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Jerry": {
       "rarity": "legendary",
@@ -1045,14 +1045,14 @@
       "need_items": [],
       "mode": "mining_2",
       "position": "-38:43:-406",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Leatherworker Liam": {
       "rarity": "uncommon",
       "need_items": [],
       "mode": "mining_2",
       "position": "-37:42:-411",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Master Librarian": {
       "rarity": "uncommon",
@@ -1061,7 +1061,7 @@
       ],
       "mode": "hub",
       "position": "-68:70:-79",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Lumber Jack": {
       "rarity": "uncommon",
@@ -1090,7 +1090,7 @@
       "need_items": [],
       "mode": "mining_2",
       "position": "-5:42:-433",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Madame Eleanor Q. Goldsworth III": {
       "rarity": "legendary",
@@ -1189,7 +1189,7 @@
       ],
       "mode": "hub",
       "position": "123:74:-38",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Puzzler": {
       "rarity": "rare",
@@ -1255,14 +1255,14 @@
       "need_items": [],
       "mode": "mining_1",
       "position": "-19:78:-325",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Fletcher Ryu": {
       "rarity": "uncommon",
       "need_items": [],
       "mode": "mining_2",
       "position": "-22:41:-415",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Sargwyn": {
       "rarity": "uncommon",
@@ -1315,7 +1315,7 @@
       "need_items": [],
       "mode": "mining_2",
       "position": "-45:43:-405",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Tammy": {
       "rarity": "rare",
@@ -1363,7 +1363,7 @@
       "need_items": [],
       "mode": "mining_2",
       "position": "5:42:-429",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Trevor": {
       "rarity": "uncommon",
@@ -1377,7 +1377,7 @@
       "need_items": [],
       "mode": "mining_2",
       "position": "-4:41:-417",
-      "skinOrType": "EntityVillager"
+      "skinOrType": "Villager"
     },
     "Vinyl Collector": {
       "rarity": "rare",
