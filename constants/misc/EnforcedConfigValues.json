@@ -238,6 +238,17 @@
       ],
       "affectedVersion": "9.2.0",
       "extraMessage": "Will be re-enabled in 9.3.0"
+    },
+    {
+      "enforcedValues": [
+        {
+          "path": "hunting.mobHighlight.invisibug.enabled",
+          "value": false
+        }
+      ],
+      "minimumAffectedVersion": "7.52.0",
+      "affectedVersion": "10.0.0",
+      "extraMessage": "Acted incorrectly in relation to Sven Tier 5 bosses"
     }
   ]
 }
