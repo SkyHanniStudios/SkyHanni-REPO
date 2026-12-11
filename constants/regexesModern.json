@@ -1,5 +1,5 @@
 {
-  "sourceLabel": "ed6101e",
+  "sourceLabel": "004df29",
   "regexes": {
     "abiphone.snake.name": "Snake|Eat 8 apples to win!",
     "achievements.bestiary": "Bestiary Milestone (?\u003cmilestone\u003e.*)",
@@ -1823,7 +1823,7 @@
     "stats.menu.no-color.nether.stalk.fortune": "\\s* Nether Wart Fortune (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
     "stats.menu.no-color.ore.fortune": "\\s* Ore Fortune (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
     "stats.menu.no-color.overbloom": "\\s* Overbloom (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
-    "stats.menu.no-color.pet.luck": "\\s* Pet Luck (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
+    "stats.menu.no-color.pet.growth": "\\s* Pet Growth (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
     "stats.menu.no-color.potato.fortune": "\\s* Potato Fortune (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
     "stats.menu.no-color.pressure.resistance": "\\s* Pressure Resistance (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
     "stats.menu.no-color.pristine": "\\s* Pristine (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
@@ -1906,7 +1906,7 @@
     "stats.tablist.no-color.nether.stalk.fortune": " *Nether Wart Fortune: (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
     "stats.tablist.no-color.ore.fortune": " *Ore Fortune: (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
     "stats.tablist.no-color.overbloom": " *Overbloom: (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
-    "stats.tablist.no-color.pet.luck": " *Pet Luck: (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
+    "stats.tablist.no-color.pet.growth": " *Pet Growth: (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
     "stats.tablist.no-color.potato.fortune": " *Potato Fortune: (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
     "stats.tablist.no-color.pressure.resistance": " *Pressure Resistance: (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
     "stats.tablist.no-color.pristine": " *Pristine: (?\u003cvalue\u003e[\\d,.]+)(?: .*)?",
