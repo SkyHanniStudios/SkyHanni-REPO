@@ -184,7 +184,8 @@
     },
     "bcf51b2e-9023-4125-984b-f89b28ce84bf": {
       "suffix": "§d§l:3",
-      "display_name": "NeoNyaa"
+      "componentSuffix": [{"atlas":"gui", "color": "white", "sprite":"skyhanni:trans"}, {"atlas":"gui", "color": "white", "sprite":"skyhanni:trans"}, {"atlas":"gui", "color": "white", "sprite":"skyhanni:bi"}, {"atlas":"gui", "color": "white", "sprite":"skyhanni:bi"}],
+      "display_name": "NeoFur"
     },
     "dda9df5f-3c33-48ab-a2ed-9cd4a4ecad0d": {
       "display_name": "NetheriteMiner"
