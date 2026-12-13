@@ -25,7 +25,7 @@
       "Hub Guardian": {
         "chat_message": "You've discovered a Hub Guardian of the sea.",
         "fishing_experience": 1452,
-        "rarity": "LEGENDARY"
+        "rarity": "LEGENDARY",
         "rare": true
       },
       "Water Hydra": {
