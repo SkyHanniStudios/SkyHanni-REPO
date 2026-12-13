@@ -1,5 +1,5 @@
 {
-  "sourceLabel": "004df29",
+  "sourceLabel": "aa3b821",
   "regexes": {
     "abiphone.snake.name": "Snake|Eat 8 apples to win!",
     "achievements.bestiary": "Bestiary Milestone (?\u003cmilestone\u003e.*)",
@@ -1028,7 +1028,11 @@
     "inventory.cake-tracker.cake.purchased": "§eYou purchased (?:§.)*New Year Cake \\(Year (?\u003cyear\u003e[\\d,]+)\\) (?:§.)*for (?:§.)+(?\u003ccoins\u003e[\\d,]+) coins(?:§.)+!",
     "inventory.carnival-shop-helper.carnival.overviewinventories": "(?:§.)*(?:Souvenir Shop|Carnival Perks)",
     "inventory.carnival-shop-helper.carnival.tokens.current": ".*§7Your Tokens: §a(?\u003ctokens\u003e[\\d,]*)",
+    "inventory.chestvalue.minion": ".* Minion (?:[IVX]{1,4}|\\d+)$",
     "inventory.chestvalue.relevant": "Personal Vault|Chest Storage|Wood Chest\\+",
+    "inventory.chestvalue.storages.0": "Ender Chest \\((?\u003cpage\u003e\\d+)/\\d+\\)",
+    "inventory.chestvalue.storages.1": ".* Backpack (?:✦ )?\\(Slot #(?\u003cpage\u003e\\d+)\\)",
+    "inventory.chestvalue.storages.2": "Rift Storage(?: \\((?\u003cpage\u003e\\d+)/\\d+\\))?",
     "inventory.chocolate.factory.chat.hide.0": "§cYou don\u0027t have enough Chocolate!",
     "inventory.chocolate.factory.chat.hide.1": "§cYou don\u0027t have the required items!",
     "inventory.chocolate.factory.chat.hide.2": "§cYou must collect (.*) all-time Chocolate!",
