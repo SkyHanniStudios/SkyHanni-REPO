@@ -1,4 +1,41 @@
 {
+  "HUB": {
+    "chat_color": "§b",
+    "sea_creatures": {
+      "Sea Walker": {
+        "chat_message": "You caught a Sea Walker.",
+        "fishing_experience": 25,
+        "rarity": "COMMON"
+      },
+      "Sea Archer": {
+        "chat_message": "You reeled in a Sea Archer.",
+        "fishing_experience": 25,
+        "rarity": "UNCOMMON"
+      },
+      "Sea Leech": {
+        "chat_message": "Gross! A Sea Leech!",
+        "fishing_experience": 25,
+        "rarity": "RARE"
+      },
+      "Outpost Protector": {
+        "chat_message": "You have awoken the Outpost Protector, prepare for a battle!",
+        "fishing_experience": 30,
+        "rarity": "EPIC"
+      },
+      "Hub Guardian": {
+        "chat_message": "You've discovered a Hub Guardian of the sea.",
+        "fishing_experience": 1452,
+        "rarity": "LEGENDARY"
+        "rare": true
+      },
+      "Water Hydra": {
+        "chat_message": "The Water Hydra has come to test your strength.",
+        "fishing_experience": 3100,
+        "rarity": "MYTHIC",
+        "rare": true
+      }
+    }
+  },
   "PARK": {
     "chat_color": "§b",
     "sea_creatures": {
@@ -38,20 +75,10 @@
         "fishing_experience": 41,
         "rarity": "COMMON"
       },
-      "Sea Walker": {
-        "chat_message": "You caught a Sea Walker.",
-        "fishing_experience": 68,
-        "rarity": "COMMON"
-      },
       "Sea Guardian": {
         "chat_message": "You stumbled upon a Sea Guardian.",
         "fishing_experience": 101,
         "rarity": "COMMON"
-      },
-      "Sea Archer": {
-        "chat_message": "You reeled in a Sea Archer.",
-        "fishing_experience": 169,
-        "rarity": "UNCOMMON"
       },
       "Rider of the Deep": {
         "chat_message": "The Rider of the Deep has emerged.",
@@ -67,11 +94,6 @@
         "fishing_experience": 405,
         "rarity": "RARE"
       },
-      "Sea Leech": {
-        "chat_message": "Gross! A Sea Leech!",
-        "fishing_experience": 675,
-        "rarity": "RARE"
-      },
       "Guardian Defender": {
         "chat_message": "You've discovered a Guardian Defender of the sea.",
         "fishing_experience": 1013,
@@ -81,12 +103,6 @@
         "chat_message": "You have awoken the Deep Sea Protector, prepare for a battle!",
         "fishing_experience": 2721,
         "rarity": "EPIC"
-      },
-      "Water Hydra": {
-        "chat_message": "The Water Hydra has come to test your strength.",
-        "fishing_experience": 4050,
-        "rarity": "LEGENDARY",
-        "rare": true
       }
     }
   },
