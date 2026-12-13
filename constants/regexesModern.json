@@ -1,5 +1,5 @@
 {
-  "sourceLabel": "aa3b821",
+  "sourceLabel": "7bee350",
   "regexes": {
     "abiphone.snake.name": "Snake|Eat 8 apples to win!",
     "achievements.bestiary": "Bestiary Milestone (?\u003cmilestone\u003e.*)",
@@ -1660,9 +1660,9 @@
     "rift.everywhere.motes.lifetime-nocolor": "\\s+Lifetime Motes: (?\u003cmotes\u003e[\\d,.]+)",
     "rift.everywhere.motesorb": "§5§lORB! §r§dPicked up §r§5+.* Motes§r§d.*",
     "rift.everywhere.nametag.timer": "(?\u003ctime\u003e\\d+) ",
-    "rift.punchcard.limit": "§c§lUH OH! §r§cYou reached the limit of 20 players you can punch in one session!",
-    "rift.punchcard.new": "§5§lPUNCHCARD! §r§eYou punched §r§.(?:.*?)?(?\u003cname\u003e\\w+)§r§. §r§eand both regained §r§a\\+25 Rift Time§r§e!",
-    "rift.punchcard.repeat": "§c§lAWKWARD! §r§cThis player has already been punched by you\\.\\.\\. somehow!",
+    "rift.punchcard.limit.colorless": "UH OH! You reached the limit of 20 players you can punch in one session!",
+    "rift.punchcard.new.colorless": "PUNCHCARD! You punched (?:\\[[^]]+\\] )?(?\u003cname\u003e\\w+) and both regained \\+25 Rift Time!",
+    "rift.punchcard.repeat.colorless": "AWKWARD! This player has already been punched by you\\.\\.\\. somehow!",
     "rift.ubik.cooldown": "SPLIT! You need to wait (?\u003cduration\u003e.+) before you can play again\\.",
     "rift.ubik.inventory": "Split or Steal",
     "rift.ubik.inventory-name": "Split or Steal",
