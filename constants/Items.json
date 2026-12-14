@@ -464,7 +464,8 @@
     "FIELD_MOUSE": "PEST",
     "EARTHWORM": "TERMITE",
     "ZEALOT_BRUISER": "BRUISER",
-    "BEETLE": "CROPEETLE"
+    "BEETLE": "CROPEETLE",
+    "PACKRAT": "PACKRAT_SKULL"
   },
   "distance_enchant_data": {
     "LEGION": {
