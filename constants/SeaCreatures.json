@@ -20,13 +20,15 @@
       "Outpost Protector": {
         "chat_message": "You have awoken the Outpost Protector, prepare for a battle!",
         "fishing_experience": 30,
-        "rarity": "EPIC"
+        "rarity": "EPIC",
+        "old_names": ["Deep Sea Protector"]
       },
       "Hub Guardian": {
         "chat_message": "You've discovered a Hub Guardian of the sea.",
         "fishing_experience": 1452,
         "rarity": "LEGENDARY",
-        "rare": true
+        "rare": true,
+        "old_names": ["Guardian Defender"]
       },
       "Water Hydra": {
         "chat_message": "The Water Hydra has come to test your strength.",
@@ -93,16 +95,6 @@
         "chat_message": "Huh? A Catfish!",
         "fishing_experience": 405,
         "rarity": "RARE"
-      },
-      "Guardian Defender": {
-        "chat_message": "You've discovered a Guardian Defender of the sea.",
-        "fishing_experience": 1013,
-        "rarity": "EPIC"
-      },
-      "Deep Sea Protector": {
-        "chat_message": "You have awoken the Deep Sea Protector, prepare for a battle!",
-        "fishing_experience": 2721,
-        "rarity": "EPIC"
       }
     }
   },
