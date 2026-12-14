@@ -1,5 +1,5 @@
 {
-  "sourceLabel": "d66e6f2",
+  "sourceLabel": "c0f3a27",
   "regexes": {
     "abiphone.snake.name": "Snake|Eat 8 apples to win!",
     "achievements.bestiary": "Bestiary Milestone (?\u003cmilestone\u003e.*)",
@@ -206,8 +206,8 @@
     "combat.damageindicator.damage": "[✧✯]?\\d+[⚔+✧❤♞☄✷ﬗ✯]*",
     "combat.damageindicator.enderslayer.hits": ".* §.§l(?\u003chits\u003e\\d+) Hits?",
     "combat.deployable.black-hole": "Black Hole (?\u003ctime\u003e\\d+)s",
-    "combat.deployable.dwarven-lantern": "Dwarven Lantern (?\u003ctime\u003e\\d+)s",
     "combat.deployable.glacite-lantern": "Glacite Lantern (?\u003ctime\u003e\\d+)s",
+    "combat.deployable.golemheart-lantern": "Golemheart Lantern (?\u003ctime\u003e\\d+)s",
     "combat.deployable.mana-flux": "Mana Flux (?\u003ctime\u003e\\d+)s",
     "combat.deployable.mithril-lantern": "Mithril Lantern (?\u003ctime\u003e\\d+)s",
     "combat.deployable.overflux": "Overflux (?\u003ctime\u003e\\d+)s",
