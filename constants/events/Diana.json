@@ -4,7 +4,7 @@
     "ARCHAIC_SPADE",
     "DEIFIC_SPADE"
   ],
-  "sphinx_questions": {
+  "sphinx_questions_new": {
     "//": "Try to keep the list alphabetical",
     "How do you obtain the Dark Purple Dye?": {
       "wrong": [
