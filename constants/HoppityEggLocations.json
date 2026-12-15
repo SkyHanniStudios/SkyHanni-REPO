@@ -230,7 +230,10 @@
       "todo_golemforge_forge": "20:74:-295",
       "todo_gold_mine_ladder": "52:94:-316",
       "todo_golemforge_waxin_wally": "9:103:-313",
-      "todo_golemforge_upper_ladders": "-20:81:-262"
+      "todo_golemforge_upper_ladders": "-20:81:-262",
+      "todo_golemforge_waxin_wally_lower": "-13:98:-294",
+      "todo_golemforge_rustys_closet": "-3:77:-271",
+      "todo_copper_mine_entrance_top": "-54:79:-261"
     },
     "CRYSTAL_HOLLOWS": {
       "crystal_hollows_sisko": "494:106:556",
