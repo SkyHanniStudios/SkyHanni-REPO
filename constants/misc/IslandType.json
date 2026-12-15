@@ -114,9 +114,9 @@
       "api_name": "mining_1",
       "bounds": {
         "max_x": 95,
-        "min_x": -64,
+        "min_x": -112,
         "max_z": -209,
-        "min_z": -368
+        "min_z": -384
       }
     },
     "GARDEN": {
