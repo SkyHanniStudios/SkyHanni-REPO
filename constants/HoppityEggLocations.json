@@ -237,7 +237,9 @@
       "todo_iron_mine_upper": "-64:96:-311",
       "todo_iron_mine_wood_platform": "-71:85:-342",
       "todo_gold_mine_gold_forger": "36:89:-319",
-      "todo_golemforge_coles_home": "-18:80:-280"
+      "todo_golemforge_coles_home": "-18:80:-280",
+      "todo_iron_mine_wood_platform_east": "-49:86:-327",
+      "todo_gold_mine_bottom": "56:82:-330"
     },
     "CRYSTAL_HOLLOWS": {
       "crystal_hollows_sisko": "494:106:556",
