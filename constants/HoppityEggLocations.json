@@ -234,7 +234,9 @@
       "todo_golemforge_waxin_wally_lower": "-13:98:-294",
       "todo_golemforge_rustys_closet": "-3:77:-271",
       "todo_copper_mine_entrance_top": "-54:79:-261",
-      "todo_iron_mine_upper": "-64:96:-311"
+      "todo_iron_mine_upper": "-64:96:-311",
+      "todo_iron_mine_wood_platform": "-71:85:-342",
+      "todo_gold_mine_gold_forger": "36:89:-319"
     },
     "CRYSTAL_HOLLOWS": {
       "crystal_hollows_sisko": "494:106:556",
@@ -264,7 +266,9 @@
       "todo_piglins_den_bank": "-70:76:-438",
       "todo_lapis_quarry_lift_operator": "-27:111:-431",
       "todo_cultgrounds_enchanting_table": "-50:110:-512",
-      "todo_diamond_reserve_rhys": "-35:13:-416"
+      "todo_diamond_reserve_rhys": "-35:13:-416",
+      "todo_slimehill_middle": "-59:48:-494",
+      "todo_diamond_reserve_west": "-66:20:-490"
     },
     "THE_FARMING_ISLANDS": {
       "farming_skull": "143:77:-404",
