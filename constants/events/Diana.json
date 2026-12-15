@@ -5,7 +5,14 @@
     "DEIFIC_SPADE"
   ],
   "sphinx_questions_new": {
-    "//": "Try to keep the list alphabetical",
+    "//": {
+      "wrong": [
+        "Please Try to keep the list in alphabetical question order"
+      ],
+      "correct:": [
+        "This has to be formatted this way to avoid repo errors"
+      ]
+    },
     "How do you obtain the Dark Purple Dye?": {
       "wrong": [
         "Fishing",
