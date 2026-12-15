@@ -217,7 +217,7 @@
       "hub_foraging_camp": "-138:73:-14",
       "hub_castle": "-186:87:81",
       "hub_broken_cage": "161:71:157",
-      "hub_colosseum": "160:89:34",
+      "hub_colosseum": "150:71:121",
       "hub_wizard_tower": "46:73:106",
       "hub_green_ritual": "-121:75:-178",
       "hub_farm": "42:73:-125",
@@ -229,7 +229,8 @@
     "GOLD_MINES": {
       "todo_golemforge_forge": "20:74:-295",
       "todo_gold_mine_ladder": "52:94:-316",
-      "todo_golemforge_waxin_wally": "9:103:-313"
+      "todo_golemforge_waxin_wally": "9:103:-313",
+      "todo_golemforge_upper_ladders": "-20:81:-262"
     },
     "CRYSTAL_HOLLOWS": {
       "crystal_hollows_sisko": "494:106:556",
