@@ -260,21 +260,14 @@
       "crystal_hollows_crystal_nucleus": "508:115:564"
     },
     "DEEP_CAVERNS": {
-      "deep_caverns_walter": "24:156:-38",
-      "deep_caverns_lapis_miner": "-11:120:37",
-      "deep_caverns_pigmen_sign": "1:110:45",
-      "deep_caverns_redstone_miner": "21:104:17",
-      "deep_caverns_diamond_sanctuary": "46:38:22",
-      "deep_caverns_rhys": "31:12:13",
-      "deep_caverns_slimehill": "20:68:43",
-      "deep_caverns_fossil": "38:12:20",
-      "deep_caverns_portal": "4:148:88",
-      "deep_caverns_entrance_top": "11:176:58",
-      "deep_caverns_peak": "-34:207:38",
-      "deep_caverns_platform": "22:159:27",
-      "deep_caverns_gunpowder_mines": "56:151:23",
-      "deep_caverns_fire": "1:153:37",
-      "deep_caverns_entrance_steps": "7:157:63"
+      "todo_lapis_quarry_water": "21:107:-449",
+      "todo_lapis_quarry_ledge": "-26:114:-469",
+      "todo_redstone_caverns_stairs": "-33:79:-487",
+      "todo_piglins_den_fire": "-48:74:-436",
+      "todo_slimehill_slime_block": "21:48:-495",
+      "todo_diamond_reserve_lava": "8:19:-495",
+      "todo_redstone_caverns_walkway": "6:81:-426",
+      "todo_piglins_den_bank": "-70:76:-438"
     },
     "THE_FARMING_ISLANDS": {
       "farming_skull": "143:77:-404",
