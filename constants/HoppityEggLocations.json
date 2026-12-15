@@ -225,23 +225,7 @@
       "hub_wilderness": "147:113:117",
       "hub_fishing_outpost": "149:69.0:-41"
     },
-    "GOLD_MINES": {
-      "gold_mine_coal_pile": "15:75:-290",
-      "gold_mine_crate": "-25:79:-282",
-      "gold_mine_gold_forger": "-30:74:-293",
-      "gold_mine_rusty": "-25:78:-328",
-      "gold_mine_stairs": "-18:62:-353",
-      "gold_mine_launch_pad": "-11:68:-397",
-      "gold_mine_fairy_soul": "17:57:-340",
-      "gold_mine_fire": "-22:37:-336",
-      "gold_mine_pickaxe": "-19:25:-305",
-      "gold_mine_iron_forger": "-2:82:-309",
-      "gold_mine_windmill": "41:80:-311",
-      "gold_mine_lava": "-49:94:-335",
-      "gold_mine_forge": "-44:77:-303",
-      "gold_mine_entrance": "-15:104:-313",
-      "gold_mine_mountain": "-19:143:-361"
-    },
+    "GOLD_MINES": {},
     "CRYSTAL_HOLLOWS": {
       "crystal_hollows_sisko": "494:106:556",
       "crystal_hollows_greatforge": "533:108:556",
@@ -267,7 +251,9 @@
       "todo_slimehill_slime_block": "21:48:-495",
       "todo_diamond_reserve_lava": "8:19:-495",
       "todo_redstone_caverns_walkway": "6:81:-426",
-      "todo_piglins_den_bank": "-70:76:-438"
+      "todo_piglins_den_bank": "-70:76:-438",
+      "todo_lapis_quarry_lift_operator": "-27:111:-431",
+      "todo_cultgrounds_enchanting_table": "-50:110:-512"
     },
     "THE_FARMING_ISLANDS": {
       "farming_skull": "143:77:-404",

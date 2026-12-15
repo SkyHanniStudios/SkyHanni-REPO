@@ -11,8 +11,8 @@
       "name": "The End",
       "api_name": "combat_3",
       "max_players": 28,
-      "bounds": { 
-        "max_x": -369, 
+      "bounds": {
+        "max_x": -369,
         "min_x": -800,
         "max_z": -113,
         "min_z": -433
@@ -27,7 +27,7 @@
       "name": "Crimson Isle",
       "api_name": "crimson_isle",
       "bounds": {
-        "max_x": 63, 
+        "max_x": 63,
         "min_x": -768,
         "max_z": -337,
         "min_z": -1104
@@ -38,7 +38,7 @@
       "api_name": "mining_3",
       "max_players": 26,
       "bounds": {
-        "max_x": 351, 
+        "max_x": 351,
         "min_x": -240,
         "max_z": 500,
         "min_z": -208
@@ -48,7 +48,7 @@
       "name": "Dungeon Hub",
       "api_name": "dungeon_hub",
       "bounds": {
-        "max_x": 31, 
+        "max_x": 31,
         "min_x": -144,
         "max_z": 143,
         "min_z": -96
@@ -64,7 +64,7 @@
       "api_name": "hub",
       "max_players": 26,
       "bounds": {
-        "max_x": 207, 
+        "max_x": 207,
         "min_x": -296,
         "max_z": 223,
         "min_z": -272
@@ -79,7 +79,7 @@
       "name": "The Farming Islands",
       "api_name": "farming_1",
       "bounds": {
-        "max_x": 415, 
+        "max_x": 415,
         "min_x": 65,
         "max_z": -178,
         "min_z": -650
@@ -93,7 +93,7 @@
       "name": "The Park",
       "api_name": "foraging_1",
       "bounds": {
-        "max_x": -209, 
+        "max_x": -209,
         "min_x": -496,
         "max_z": 95,
         "min_z": -160
@@ -103,20 +103,20 @@
       "name": "Deep Caverns",
       "api_name": "mining_2",
       "bounds": {
-        "max_x": 93, 
-        "min_x": -272,
-        "max_z": 191,
-        "min_z": -96
+        "max_x": 79,
+        "min_x": -128,
+        "max_z": -353,
+        "min_z": -576
       }
     },
     "GOLD_MINES": {
       "name": "Golemforge",
       "api_name": "mining_1",
       "bounds": {
-        "max_x": 47, 
-        "min_x": -112,
-        "max_z": -178,
-        "min_z": -496
+        "max_x": 95,
+        "min_x": -64,
+        "max_z": -209,
+        "min_z": -368
       }
     },
     "GARDEN": {
@@ -129,8 +129,8 @@
     "SPIDER_DEN": {
       "name": "Spider's Den",
       "api_name": "combat_1",
-      "bounds": { 
-        "max_x": -113, 
+      "bounds": {
+        "max_x": -113,
         "min_x": -512,
         "max_z": -113,
         "min_z": -433
@@ -141,7 +141,7 @@
       "api_name": "winter",
       "max_players": 27,
       "bounds": {
-        "max_x": 127, 
+        "max_x": 127,
         "min_x": -142,
         "max_z": 143,
         "min_z": -140
