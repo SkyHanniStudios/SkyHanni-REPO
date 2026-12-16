@@ -239,7 +239,9 @@
       "todo_gold_mine_gold_forger": "36:89:-319",
       "todo_golemforge_coles_home": "-18:80:-280",
       "todo_iron_mine_wood_platform_east": "-49:86:-327",
-      "todo_gold_mine_bottom": "56:82:-330"
+      "todo_gold_mine_bottom": "56:82:-330",
+      "todo_golemforge_spawn": "11:69:-243",
+      "todo_copper_mine_copper_forger": "-66:75:-274"
     },
     "CRYSTAL_HOLLOWS": {
       "crystal_hollows_sisko": "494:106:556",
@@ -271,7 +273,8 @@
       "todo_cultgrounds_enchanting_table": "-50:110:-512",
       "todo_diamond_reserve_rhys": "-35:13:-416",
       "todo_slimehill_middle": "-59:48:-494",
-      "todo_diamond_reserve_west": "-66:20:-490"
+      "todo_diamond_reserve_west": "-66:20:-490",
+      "todo_slimehill_fisherman_felix": "-19:42:-408"
     },
     "THE_FARMING_ISLANDS": {
       "farming_skull": "143:77:-404",
