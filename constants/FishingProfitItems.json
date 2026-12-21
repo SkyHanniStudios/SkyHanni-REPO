@@ -148,7 +148,10 @@
       "FISH_THE_FISH",
       "SWAMP_THE_FISH",
       "PLASMA",
-      "INK_SPLAT"
+      "INK_SPLAT",
+      "WALKER_SCUTE",
+      "SOGGY_SKULL",
+      "LEECH_SUCKER"
     ],
     "Lava": [
       "MAGMA_FISH",
