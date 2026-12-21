@@ -1,0 +1,657 @@
+{
+    "ALERT_FLARE": {
+        "internal_names": [
+            "ALERT_FLARE",
+            "WARNING_FLARE"
+        ],
+        "cooldown": 20000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.firework_rocket.launch",
+                "pitch": 1.0,
+                "volume": 3.0
+            }
+        ]
+    },
+    "ATOMSPLIT_KATANA": {
+        "internal_names": [
+            "ATOMSPLIT_KATANA",
+            "VORPAL_KATANA",
+            "VOIDEDGE_KATANA"
+        ],
+        "cooldown": 0,
+        "uptime": 4000,
+        "triggers": [
+            {
+                "type": "ACTION_BAR",
+                "text": "Mana (Soulcry)",
+                "match": "CONTAINS"
+            }
+        ]
+    },
+    "ECHO": {
+        "internal_names": [
+            "ANCESTRAL_SPADE"
+        ],
+        "cooldown": 3000,
+        "triggers": [
+            {
+                "type": "ACTION_BAR",
+                "text": "Mana (Echo)",
+                "match": "CONTAINS"
+            }
+        ]
+    },
+    "EMBER_ROD": {
+        "internal_names": [
+            "EMBER_ROD"
+        ],
+        "cooldown": 30000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.ghast.shoot",
+                "pitch": 1.0,
+                "volume": 0.3
+            }
+        ]
+    },
+    "ENDER_BOW": {
+        "internal_names": [
+            "ENDER_BOW"
+        ],
+        "cooldown": 5000,
+        "triggers": [
+            {
+                "type": "ACTION_BAR",
+                "text": "Mana (Ender Warp)",
+                "match": "CONTAINS"
+            }
+        ]
+    },
+    "END_STONE_SWORD": {
+        "internal_names": [
+            "END_STONE_SWORD"
+        ],
+        "cooldown": 5000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.zombie_villager.converted",
+                "pitch": 2.0,
+                "volume": 0.3
+            }
+        ]
+    },
+    "ENRAGER": {
+        "internal_names": [
+            "ENRAGER"
+        ],
+        "cooldown": 20000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.ender_dragon.growl",
+                "pitch": 0.4920635,
+                "volume": 2.0
+            }
+        ]
+    },
+    "FIRE_FREEZE_STAFF": {
+        "internal_names": [
+            "FIRE_FREEZE_STAFF"
+        ],
+        "cooldown": 10000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.elder_guardian.ambient",
+                "pitch": 2.0,
+                "volume": 0.2
+            }
+        ]
+    },
+    "FIRE_FURY_STAFF": {
+        "internal_names": [
+            "FIRE_FURY_STAFF"
+        ],
+        "cooldown": 20000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "block.lava.pop",
+                "pitch": 1.0,
+                "volume": 1.0
+            }
+        ]
+    },
+    "FIRE_VEIL_WAND": {
+        "internal_names": [
+            "FIRE_VEIL_WAND"
+        ],
+        "cooldown": 5000,
+        "triggers": [
+            {
+                "type": "ACTION_BAR",
+                "text": "Mana (Fire Veil)",
+                "match": "CONTAINS"
+            }
+        ]
+    },
+    "GIANTS_SWORD": {
+        "internal_names": [
+            "GIANTS_SWORD"
+        ],
+        "cooldown": 30000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "block.anvil.land",
+                "pitch": 0.4920635,
+                "volume": 0.5
+            }
+        ]
+    },
+    "GOLEM_SWORD": {
+        "internal_names": [
+            "GOLEM_SWORD"
+        ],
+        "cooldown": 3000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.generic.explode",
+                "pitch": 4.047619,
+                "volume": 0.2
+            }
+        ]
+    },
+    "GYROKINETIC_WAND_LEFT": {
+        "internal_names": [
+            "GYROKINETIC_WAND"
+        ],
+        "cooldown": 30000,
+        "alternative_position": true,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.enderman.teleport",
+                "pitch": 0.61904764,
+                "volume": 1.0
+            }
+        ]
+    },
+    "GYROKINETIC_WAND_RIGHT": {
+        "internal_names": [
+            "GYROKINETIC_WAND"
+        ],
+        "cooldown": 10000,
+        "uptime": 6000,
+        "uptime_color": "BLUE",
+        "triggers": [
+            {
+                "type": "CHAT",
+                "text": "You aligned "
+            }
+        ]
+    },
+    "HOLY_ICE": {
+        "internal_names": [
+            "HOLY_ICE"
+        ],
+        "cooldown": 4000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.generic.drink",
+                "pitch": 1.8,
+                "pitch_tolerance": 0.05,
+                "volume": 1.0
+            }
+        ]
+    },
+    "ICE_SPRAY_WAND": {
+        "internal_names": [
+            "ICE_SPRAY_WAND",
+            "STARRED_ICE_SPRAY_WAND"
+        ],
+        "cooldown": 5000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.ender_dragon.growl",
+                "pitch": 1.0,
+                "volume": 1.0
+            }
+        ]
+    },
+    "IMPLOSION_SCROLL": {
+        "internal_names": [
+            "IMPLOSION_SCROLL"
+        ],
+        "cooldown": 10000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.generic.explode",
+                "pitch": 1.0,
+                "volume": 1.0
+            }
+        ]
+    },
+    "INK_WAND": {
+        "internal_names": [
+            "INK_WAND"
+        ],
+        "cooldown": 30000,
+        "triggers": [
+            {
+                "type": "ACTION_BAR",
+                "text": "Mana (Ink Bomb)",
+                "match": "CONTAINS"
+            }
+        ]
+    },
+    "LIVID_DAGGER": {
+        "internal_names": [
+            "LIVID_DAGGER"
+        ],
+        "cooldown": 5000,
+        "triggers": [
+            {
+                "type": "ACTION_BAR",
+                "text": "Mana (Throw)",
+                "match": "CONTAINS"
+            }
+        ]
+    },
+    "PIGMAN_SWORD": {
+        "internal_names": [
+            "PIGMAN_SWORD"
+        ],
+        "cooldown": 5000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.piglin.angry",
+                "pitch": 2.0,
+                "volume": 0.3
+            }
+        ]
+    },
+    "RAGNAROCK_AXE": {
+        "internal_names": [
+            "RAGNAROCK_AXE"
+        ],
+        "cooldown": 20000,
+        "triggers": [
+            {
+                "type": "ACTION_BAR",
+                "text": "CASTING IN ",
+                "match": "CONTAINS",
+                "activation": {
+                    "uptime": 3000,
+                    "color": "WHITE"
+                }
+            },
+            {
+                "type": "ACTION_BAR",
+                "text": "CASTING",
+                "match": "CONTAINS",
+                "activation": {
+                    "uptime": 10000,
+                    "color": "DARK_PURPLE",
+                    "keep_cooldown": true
+                }
+            },
+            {
+                "type": "ACTION_BAR",
+                "text": "CANCELLED",
+                "match": "CONTAINS",
+                "activation": {
+                    "cooldown": 17000
+                }
+            },
+            {
+                "type": "CHAT",
+                "text": "Ragnarock was cancelled due to being hit!",
+                "activation": {
+                    "cooldown": 17000
+                }
+            }
+        ]
+    },
+    "ROGUE_SWORD": {
+        "internal_names": [
+            "ROGUE_SWORD"
+        ],
+        "cooldown": 0,
+        "uptime": 30000,
+        "triggers": [
+            {
+                "type": "ACTION_BAR",
+                "text": "Mana (Speed Boost)",
+                "match": "CONTAINS"
+            }
+        ]
+    },
+    "ROYAL_PIGEON": {
+        "internal_names": [
+            "ROYAL_PIGEON"
+        ],
+        "cooldown": 5000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.bat.ambient",
+                "pitch": 0.4920635,
+                "volume": 1.0
+            }
+        ]
+    },
+    "SHADOW_FURY": {
+        "internal_names": [
+            "SHADOW_FURY",
+            "STARRED_SHADOW_FURY"
+        ],
+        "cooldown": 15000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.enderman.teleport"
+            }
+        ]
+    },
+    "SHADOW_WARP_SCROLL": {
+        "internal_names": [
+            "SHADOW_WARP_SCROLL"
+        ],
+        "cooldown": 10000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "block.lava.extinguish",
+                "pitch": 0.4920635,
+                "volume": 1.0
+            }
+        ]
+    },
+    "SOS_FLARE": {
+        "internal_names": [
+            "SOS_FLARE"
+        ],
+        "cooldown": 10000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.firework_rocket.launch",
+                "pitch": 1.0,
+                "volume": 3.0
+            }
+        ]
+    },
+    "SOUL_ESOWARD": {
+        "internal_names": [
+            "SOUL_ESOWARD"
+        ],
+        "cooldown": 20000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.wolf.pant",
+                "pitch": 1.3968254,
+                "volume": 0.4
+            }
+        ]
+    },
+    "STAFF_OF_THE_VOLCANO": {
+        "internal_names": [
+            "STAFF_OF_THE_VOLCANO"
+        ],
+        "cooldown": 30000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.generic.explode",
+                "pitch": 0.4920635,
+                "volume": 0.5
+            },
+            {
+                "type": "SOUND",
+                "sound": "entity.generic.eat",
+                "pitch": 1.0,
+                "volume": 1.0
+            }
+        ]
+    },
+    "STARLIGHT_WAND": {
+        "internal_names": [
+            "STARLIGHT_WAND"
+        ],
+        "cooldown": 2000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.bat.hurt",
+                "volume": 0.1
+            }
+        ]
+    },
+    "SWORD_OF_BAD_HEALTH": {
+        "internal_names": [
+            "SWORD_OF_BAD_HEALTH"
+        ],
+        "cooldown": 5000,
+        "triggers": [
+            {
+                "type": "CHAT",
+                "text": "You buffed yourself for "
+            }
+        ]
+    },
+    "TACTICAL_INSERTION": {
+        "internal_names": [
+            "TACTICAL_INSERTION"
+        ],
+        "cooldown": 20000,
+        "uptime": 3000,
+        "uptime_color": "DARK_PURPLE",
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "item.flintandsteel.use",
+                "pitch": 0.74603176,
+                "volume": 1.0,
+                "requires_click": false
+            }
+        ]
+    },
+    "TALBOTS_THEODOLITE": {
+        "internal_names": [
+            "TALBOTS_THEODOLITE"
+        ],
+        "cooldown": 10000,
+        "triggers": [
+            {
+                "type": "ACTION_BAR",
+                "text": "Mana (Track)",
+                "match": "CONTAINS"
+            }
+        ]
+    },
+    "TOTEM_OF_CORRUPTION": {
+        "internal_names": [
+            "TOTEM_OF_CORRUPTION"
+        ],
+        "cooldown": 20000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "block.lever.click",
+                "pitch": 0.84126985,
+                "volume": 0.5
+            }
+        ]
+    },
+    "VOODOO_DOLL": {
+        "internal_names": [
+            "VOODOO_DOLL"
+        ],
+        "cooldown": 5000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.ghast.hurt",
+                "pitch": 1.65,
+                "pitch_tolerance": 0.05,
+                "volume": 1.0
+            }
+        ]
+    },
+    "VOODOO_DOLL_WILTED": {
+        "internal_names": [
+            "VOODOO_DOLL_WILTED"
+        ],
+        "cooldown": 3000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.ghast.hurt",
+                "pitch": 1.65,
+                "pitch_tolerance": 0.05,
+                "volume": 1.0
+            }
+        ]
+    },
+    "WAND_OF_ATONEMENT": {
+        "internal_names": [
+            "WAND_OF_ATONEMENT",
+            "WAND_OF_HEALING",
+            "WAND_OF_MENDING",
+            "WAND_OF_RESTORATION"
+        ],
+        "cooldown": 0,
+        "uptime": 6000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "block.lava.pop",
+                "pitch": 0.7619048,
+                "volume": 0.15
+            }
+        ]
+    },
+    "WAND_OF_STRENGTH": {
+        "internal_names": [
+            "WAND_OF_STRENGTH"
+        ],
+        "cooldown": 10000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.generic.eat",
+                "pitch": 0.4920635,
+                "volume": 1.0
+            }
+        ]
+    },
+    "WEIRDER_TUBA": {
+        "internal_names": [
+            "WEIRDER_TUBA"
+        ],
+        "cooldown": 30000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "hypixel_skyblock:mob.wolf_howl1",
+                "volume": 0.5
+            },
+            {
+                "type": "SOUND",
+                "sound": "hypixel_skyblock:mob.wolf_howl2",
+                "volume": 0.5
+            }
+        ]
+    },
+    "WEIRD_TUBA": {
+        "internal_names": [
+            "WEIRD_TUBA"
+        ],
+        "cooldown": 20000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "hypixel_skyblock:mob.wolf_howl1",
+                "volume": 0.5
+            },
+            {
+                "type": "SOUND",
+                "sound": "hypixel_skyblock:mob.wolf_howl2",
+                "volume": 0.5
+            }
+        ]
+    },
+    "WITHER_CLOAK": {
+        "internal_names": [
+            "WITHER_CLOAK"
+        ],
+        "cooldown": 10000,
+        "triggers": [
+            {
+                "type": "CHAT",
+                "text": "Creeper Veil Activated!",
+                "activation": {
+                    "uptime": 10000,
+                    "color": "LIGHT_PURPLE",
+                    "cooldown": 0
+                }
+            },
+            {
+                "type": "CHAT",
+                "text": "Creeper Veil De-activated! (Expired)"
+            },
+            {
+                "type": "CHAT",
+                "text": "Not enough mana! Creeper Veil De-activated!"
+            },
+            {
+                "type": "CHAT",
+                "text": "Creeper Veil De-activated!",
+                "activation": {
+                    "cooldown": 5000
+                }
+            }
+        ]
+    },
+    "WITHER_IMPACT": {
+        "internal_names": [],
+        "cooldown": 0,
+        "uptime": 5000,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.zombie_villager.cure",
+                "pitch": 0.6984127,
+                "volume": 1.0
+            }
+        ]
+    },
+    "WITHER_SHIELD_SCROLL": {
+        "internal_names": [
+            "WITHER_SHIELD_SCROLL"
+        ],
+        "cooldown": 10000,
+        "uptime": 5000,
+        "uptime_color": "DARK_PURPLE",
+        "alternative_position": true,
+        "triggers": [
+            {
+                "type": "SOUND",
+                "sound": "entity.zombie_villager.cure",
+                "pitch": 0.6984127,
+                "volume": 1.0
+            }
+        ]
+    }
+}
