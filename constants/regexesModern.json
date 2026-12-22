@@ -1,5 +1,5 @@
 {
-  "sourceLabel": "c0f3a27",
+  "sourceLabel": "6b1e052",
   "regexes": {
     "abiphone.snake.name": "Snake|Eat 8 apples to win!",
     "achievements.bestiary": "Bestiary Milestone (?\u003cmilestone\u003e.*)",
@@ -1606,7 +1606,7 @@
     "npc-api.dialogue.response": "skyblock:dialogue_response",
     "party.invite.expired": "§eThe party invite from §r§.(?:\\[.*].)?(?\u003cplayer\u003e\\S+) §r§ehas expired\\.",
     "party.invite.received": "§r§.(?:\\[.*].)?(?\u003cplayer\u003e\\S+) §r§ehas invited you to join their party!",
-    "pet.nametag": "(?\u003cstart\u003e§8\\[§7Lv(?\u003clvl\u003e\\d+)§8]) (?\u003crarity\u003e§.)(?\u003cpet\u003e[\\w\\s]+)(?\u003cskin\u003e§. ✦)?",
+    "pet.nametag": "(?\u003cstart\u003e§8\\[§7Lv(?\u003clvl\u003e\\d+)§8]) (?\u003crarity\u003e§.)(?\u003cpet\u003e[\\w\\s-]+)(?\u003cskin\u003e§. ✦)?",
     "rabbit.requirement.factory": "§6Factory Milestones§7.",
     "rabbit.requirement.shop": "§6Shop Milestones§7.",
     "rabbit.requirement.stray": "(?:§.)+Obtained by finding a §6Golden Stray",
