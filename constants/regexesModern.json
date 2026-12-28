@@ -1,5 +1,5 @@
 {
-  "sourceLabel": "44c6ad9",
+  "sourceLabel": "901c2b2",
   "regexes": {
     "abiphone.snake.name": "Snake|Eat 8 apples to win!",
     "achievements.bestiary": "Bestiary Milestone (?\u003cmilestone\u003e.*)",
@@ -863,6 +863,7 @@
     "garden.inventory.logbook.inventory-name": "(?:\\(\\d+/\\d+\\) )?Visitor\u0027s Logbook",
     "garden.inventory.logbook.visited.colorless": "Times Visited: (?\u003ctimesVisited\u003e[0-9,.]+)",
     "garden.inventory.numbers.upgradetier": "§7Current Tier: §[ea](?\u003ctier\u003e.*)§7/§a.*",
+    "garden.inventory.skymart": "(?:\\(\\d+/\\d+\\) )?SkyMart .*",
     "garden.jacob.contests.inventory.medal": "§7You placed in the (?\u003cmedal\u003e.*) §7bracket!",
     "garden.level.chat.increase": " {4}§r§8\\+§r§2(?\u003cexp\u003e.*) §r§7Garden Experience",
     "garden.level.inventory.levelprogress": "§7Progress to Level (?\u003ccurrentLevel\u003e[^:]*).*",
