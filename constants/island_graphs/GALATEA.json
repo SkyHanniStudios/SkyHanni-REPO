@@ -15673,7 +15673,7 @@
   },
   "1743": {
     "Position": "-697.0:87.0:6.0",
-    "Name": "Spirit Cave",
+    "Name": "Restless Cave",
     "Tags": [
       "small_area"
     ],
@@ -16304,7 +16304,7 @@
   },
   "1825": {
     "Position": "-629.0:90.0:48.0",
-    "Name": "Spirit Cave",
+    "Name": "Restless Cave",
     "Tags": [
       "small_area"
     ],
@@ -16586,7 +16586,7 @@
   },
   "1860": {
     "Position": "-728.0:94.0:17.0",
-    "Name": "Spirit Cave",
+    "Name": "Restless Cave",
     "Tags": [
       "small_area"
     ],
@@ -16644,10 +16644,6 @@
   },
   "1866": {
     "Position": "-627.0:89.0:49.0",
-    "Name": "Rename area to restless cave",
-    "Tags": [
-      "dev"
-    ],
     "Neighbours": {
       "1824": 4.36,
       "1825": 2.45
