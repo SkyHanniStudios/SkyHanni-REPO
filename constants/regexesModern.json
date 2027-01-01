@@ -1,5 +1,5 @@
 {
-  "sourceLabel": "4ca824c",
+  "sourceLabel": "3ccea2a",
   "regexes": {
     "abiphone.snake.name": "Snake|Eat 8 apples to win!",
     "achievements.bestiary": "Bestiary Milestone (?\u003cmilestone\u003e.*)",
@@ -724,7 +724,7 @@
     "fishing.tracker.chat.coins.colorless": " (?\u003ccatch\u003e.*) CATCH! You caught (?\u003ccoins\u003e[\\d,]+) Coins!",
     "fishing.trophy.odger.bronze.new": "^Bronze.*",
     "fishing.trophy.odger.discovered.new": "Discovered",
-    "fishing.trophy.trophyfish": "§6 §r§6§lTROPHY FISH! §r§fYou caught (?:§.)*(?:a )?(?:§.)*(?\u003cdisplayName\u003e§[0-9a-f](?:§k)?[\\w -]+) §r(?\u003cdisplayRarity\u003e§[0-9a-f]§l\\w+)§r§f!",
+    "fishing.trophy.trophyfish.colorless": " TROPHY FISH! You caught(?: an?)? (?\u003cdisplayName\u003e[\\w -]+?) (?\u003cdisplayRarity\u003e[A-Z]+)(?: x(?\u003camount\u003e\\d+))?!",
     "fishing.trophyfish.odger.inventory": "Trophy Fish",
     "fishing.trophyfish.odger.rank.colorless": "(?: +)?(?\u003crarity\u003e.*) ✔ \\((?\u003camount\u003e.*)\\)",
     "fishing.trophyfish.odger.rank.empty.colorless": "(?: +)?(?\u003crarity\u003e.*) ✖",
