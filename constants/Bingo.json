@@ -153,18 +153,7 @@
       ],
       "guide": [
         "You will need to start the Foraging Questline by",
-        "talking to The Lumberjack in    "Commission Master": {
-      "difficulty": "Easy",
-      "note": [
-        "Complete 8 Commissions"
-      ],
-      "guide": [
-        "Do your daily commissions in the Dwarven Mines",
-        "(4 per day). You will need Mining 12 for this.",
-        "Can also be completed in the Crystal Hollows,",
-        "though it might be harder to do so."
-      ]
-    }, The Hub.",
+        "talking to The Lumberjack in The Hub.",
         "Then, head to the Dark Thicket and speak to Ryan.",
         "Having armor with Growth and Protection should be",
         "enough to survive the trials; you can get a splash",
@@ -231,7 +220,7 @@
         "Craft a Large Storage"
       ],
       "guide": [
-        "Upgrade one of your Medium Storages to Large",
+        "Upgrade one of your Medium Storages to Large.",
         "This requires 41k Oak Logs. You should get a Treecapitator",
         "and the Haste III effect to instantly break logs in The Hub.",
         "Getting HotF levels and foraging armor/levels will also help."
