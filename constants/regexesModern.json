@@ -1,5 +1,5 @@
 {
-  "sourceLabel": "9c5d393",
+  "sourceLabel": "118c40f",
   "regexes": {
     "abiphone.snake.name": "Snake|Eat 8 apples to win!",
     "achievements.bestiary": "Bestiary Milestone (?\u003cmilestone\u003e.*)",
@@ -1143,6 +1143,7 @@
     "mining.fossil.excavator.inventory": "Fossil Excavator",
     "mining.fossilexcavator.chargesremaining": "Chisel Charges Remaining: (?\u003ccharges\u003e\\d+)",
     "mining.fossilexcavator.fossilprogress": "Fossil Excavation Progress: (?\u003cprogress\u003e[\\d.]+%)",
+    "mining.glacitemineshaft.exitarmorstand": "Exit the Glacite Mineshaft",
     "mining.glacitemineshaft.tabwidgetcorpse": "\\s*(?\u003ccorpse\u003e\\w+): (?:NOT )?LOOTED\\s*",
     "mining.hotm.inventory": "Heart of the Mountain",
     "mining.hotm.inventory.heart": "Heart of the Mountain",
