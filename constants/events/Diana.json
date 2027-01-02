@@ -4,23 +4,150 @@
     "ARCHAIC_SPADE",
     "DEIFIC_SPADE"
   ],
-  "sphinx_questions": {
-    "//": "Try to keep the list alphabetical",
-    "How do you obtain the Dark Purple Dye?": "Dark Auction",
-    "How many floors are there in The Catacombs?": "7",
-    "What does Junker Joel collect?": "Junk",
-    "What is the first type of slayer Maddox offers?": "Zombie",
-    "What item do you use to kill Pests?": "Vacuum",
-    "What type of mob is exclusive to the Fishing Festival?": "Shark",
-    "Where is the Titanoboa found?": "Backwater Bayou",
-    "Where is Trevor the Trapper found?": "Mushroom Desert",
-    "Which item rarity comes after Mythic?": "Divine",
-    "Which of these is NOT a pet?": "Slime",
-    "Which of these is NOT a type of Gemstone?": "Prismite",
-    "Which type of Gemstone has the lowest Breaking Power?": "Ruby",
-    "Who helps you apply Rod Parts?": "Roddy",
-    "Who owns the Gold Essence Shop?": "Marigold",
-    "Who runs the Chocolate Factory?": "Hoppity"
+  "sphinx_questions_new": {
+    "//": {
+      "wrong": [
+        "Please Try to keep the list in alphabetical question order"
+      ],
+      "correct:": [
+        "This has to be formatted this way to avoid repo errors"
+      ]
+    },
+    "How do you obtain the Dark Purple Dye?": {
+      "wrong": [
+        "Fishing",
+        "The End"
+      ],
+      "correct": [
+        "Dark Auction"
+      ]
+    },
+    "How many floors are there in The Catacombs?": {
+      "wrong": [
+        "6",
+        "9"
+      ],
+      "correct": [
+        "7"
+      ]
+    },
+    "What does Junker Joel collect?": {
+      "wrong": [
+        "Dyes",
+        "Pests"
+      ],
+      "correct": [
+        "Junk"
+      ]
+    },
+    "What is the first type of slayer Maddox offers?": {
+      "wrong": [
+        "Enderman",
+        "Spider"
+      ],
+      "correct": [
+        "Zombie"
+      ]
+    },
+    "What item do you use to kill Pests?": {
+      "wrong": [
+        "Axe",
+        "Hoe"
+      ],
+      "correct": [
+        "Vacuum"
+      ]
+    },
+    "What type of mob is exclusive to the Fishing Festival?": {
+      "wrong": [
+        "Snake",
+        "Whale"
+      ],
+      "correct": [
+        "Shark"
+      ]
+    },
+    "Where is the Titanoboa found?": {
+      "wrong": [
+        "Spider's Den",
+        "The Park"
+      ],
+      "correct": [
+        "Backwater Bayou"
+      ]
+    },
+    "Where is Trevor the Trapper found?": {
+      "wrong": [
+        "The Hub",
+        "The Park"
+      ],
+      "correct": [
+        "Mushroom Desert"
+      ]
+    },
+    "Which item rarity comes after Mythic?": {
+      "wrong": [
+        "Legendary",
+        "Rare"
+      ],
+      "correct": [
+        "Divine"
+      ]
+    },
+    "Which of these is NOT a pet?": {
+      "wrong": [
+        "Sheep",
+        "Slug"
+      ],
+      "correct": [
+        "Slime"
+      ]
+    },
+    "Which of these is NOT a type of Gemstone?": {
+      "wrong": [
+        "Amethyst",
+        "Peridot"
+      ],
+      "correct": [
+        "Prismite"
+      ]
+    },
+    "Which type of Gemstone has the lowest Breaking Power?": {
+      "wrong": [
+        "Jade",
+        "Topaz"
+      ],
+      "correct": [
+        "Ruby"
+      ]
+    },
+    "Who helps you apply Rod Parts?": {
+      "wrong": [
+        "Remi",
+        "Rudy"
+      ],
+      "correct": [
+        "Roddy"
+      ]
+    },
+    "Who owns the Gold Essence Shop?": {
+      "wrong": [
+        "Gemma",
+        "King Midas"
+      ],
+      "correct": [
+        "Marigold"
+      ]
+    },
+    "Who runs the Chocolate Factory?": {
+      "wrong": [
+        "Beppity",
+        "Hipppity"
+      ],
+      "correct": [
+        "Hoppity"
+      ]
+    }
   },
   "mythological_mobs": {
     "Gaia Construct": {
