@@ -1,5 +1,5 @@
 <h1 align="center">
-  SkyHanni-REPO
+  SkyHanni-Data
 </h1>
 
 This Repo is used as a JSON file storage for the Minecraft mod https://github.com/SkyHanniStudios/SkyHanni
