@@ -114,7 +114,7 @@
       ],
       "guide": [
         "Optimal tool:",
-        "Advanced Gardening Hoe (25 copper)",
+        "Advanced Gardening Hoe (25 Brass)",
         "Make a full plot of potatoes (7896 needed)",
         "in The Garden (SkyBlock Level 5)",
         "Get the potatoes to plant from The Barn."
@@ -153,7 +153,7 @@
       ],
       "guide": [
         "Optimal tool:",
-        "Advanced Gardening Axe (25 copper)",
+        "Advanced Gardening Axe (25 Brass)",
         "Make a full plot of Cocoa Beans (16716 needed",
         "or 105 enchanted) in The Garden (SkyBlock Level 5).",
         "You will need Garden Level 8.",
@@ -168,7 +168,7 @@
       "guide": [
         "For this you'll need to beat 9 tiers of the Campfire",
         "Challenge in the Park. You'll need Mushroom armor with",
-        "Growth 5, 160 Dark Oak Wood and 1,000 Spruce Wood."
+        "Growth 5, 512 Dark Oak Wood and 1,064 Spruce Wood."
       ]
     },
     "Fairy Finder": {
@@ -190,7 +190,8 @@
       "guide": [
         "Kill Goblins in the Goblin Burrows",
         "while an event is going on.",
-        "You need Mining Level 12 for this."
+        "You need to have access to the Dwarven Mines",
+        "for this."
       ]
     },
     "Ferocious": {
@@ -262,7 +263,7 @@
         "Craft a Diamond Spreading"
       ],
       "guide": [
-        "This unlocks at 5k Diamond Collection.",
+        "This unlocks at 500 Diamond Collection.",
         "Make Use of the Pure Diamonds in the Dwarven Mines",
         "for this. You'll also need 8 Vines."
       ]
@@ -278,6 +279,7 @@
         "in the Mushroom Desert.",
         "For the Enchanted Glowstone you'll need",
         "to either farm Witches on your island",
+        "or farm Sea Witches",
         "to unlock the minion or get Combat 22",
         "and mine it yourself."
       ]
